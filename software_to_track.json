@@ -1,0 +1,106 @@
+{
+  "software_to_track": {
+    "open_source": [
+      {
+        "name": "React",
+        "category": "Frontend Framework",
+        "primary_source": "npm Registry",
+        "package_identifier": "react",
+        "typical_release_frequency": "Monthly"
+      },
+      {
+        "name": "Node.js",
+        "category": "Runtime Environment",
+        "primary_source": "GitHub",
+        "package_identifier": "nodejs/node",
+        "typical_release_frequency": "Every 6 months"
+      },
+      {
+        "name": "Kubernetes",
+        "category": "Container Orchestration",
+        "primary_source": "GitHub",
+        "package_identifier": "kubernetes/kubernetes",
+        "typical_release_frequency": "Quarterly"
+      },
+      {
+        "name": "PostgreSQL",
+        "category": "Database",
+        "primary_source": "GitHub",
+        "package_identifier": "postgres/postgres",
+        "typical_release_frequency": "Annual"
+      },
+      {
+        "name": "Redis",
+        "category": "In-Memory Database",
+        "primary_source": "GitHub",
+        "package_identifier": "redis/redis",
+        "typical_release_frequency": "Bi-annual"
+      },
+      {
+        "name": "Django",
+        "category": "Web Framework",
+        "primary_source": "PyPI",
+        "package_identifier": "django",
+        "typical_release_frequency": "Every 8 months"
+      },
+      {
+        "name": "TypeScript",
+        "category": "Programming Language",
+        "primary_source": "npm Registry",
+        "package_identifier": "typescript",
+        "typical_release_frequency": "Quarterly"
+      },
+      {
+        "name": "Docker",
+        "category": "Containerization",
+        "primary_source": "GitHub",
+        "package_identifier": "moby/moby",
+        "typical_release_frequency": "Monthly"
+      }
+    ],
+    "proprietary": [
+      {
+        "name": "Visual Studio Code",
+        "vendor": "Microsoft",
+        "category": "Code Editor",
+        "primary_source": "Microsoft API",
+        "typical_release_frequency": "Monthly"
+      },
+      {
+        "name": "Google Chrome",
+        "vendor": "Google",
+        "category": "Web Browser",
+        "primary_source": "Google Release Blog",
+        "typical_release_frequency": "Every 4 weeks"
+      },
+      {
+        "name": "IntelliJ IDEA Ultimate",
+        "vendor": "JetBrains",
+        "category": "IDE",
+        "primary_source": "JetBrains API",
+        "typical_release_frequency": "Quarterly"
+      },
+      {
+        "name": "Slack",
+        "vendor": "Salesforce",
+        "category": "Team Communication",
+        "primary_source": "Slack Changelog",
+        "typical_release_frequency": "Continuous"
+      },
+      {
+        "name": "Zoom",
+        "vendor": "Zoom",
+        "category": "Video Conferencing",
+        "primary_source": "Zoom Release Notes",
+        "typical_release_frequency": "Monthly"
+      },
+      {
+        "name": "Unity",
+        "vendor": "Unity Technologies",
+        "category": "Game Engine",
+        "primary_source": "Unity Release Notes",
+        "typical_release_frequency": "Multiple per year"
+      }
+    ]
+  }
+}

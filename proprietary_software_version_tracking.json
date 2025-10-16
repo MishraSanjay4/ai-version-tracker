@@ -1,0 +1,68 @@
+{
+  "proprietary_software_version_tracking": {
+    "tracked_examples": [
+      {
+        "name": "Visual Studio Code",
+        "vendor": "Microsoft",
+        "access_method": "API",
+        "endpoint": "https://update.code.visualstudio.com/api/releases/stable",
+        "version_location": "0"
+      },
+      {
+        "name": "IntelliJ IDEA Ultimate",
+        "vendor": "JetBrains",
+        "access_method": "API",
+        "endpoint": "https://data.services.jetbrains.com/products/releases?code=IIU&latest=true&type=release",
+        "version_location": "IIU.0.version"
+      },
+      {
+        "name": "Google Chrome",
+        "vendor": "Google",
+        "access_method": "Web Scraping",
+        "endpoint": "https://chromereleases.googleblog.com/",
+        "version_location": "regex:Chrome\\s+(\\d+\\.\\d+\\.\\d+\\.\\d+)"
+      },
+      {
+        "name": "Slack",
+        "vendor": "Slack",
+        "access_method": "Web Scraping",
+        "endpoint": "https://api.slack.com/changelog",
+        "version_location": "css:h2"
+      },
+      {
+        "name": "Zoom",
+        "vendor": "Zoom",
+        "access_method": "Web Scraping",
+        "endpoint": "https://support.zoom.us/hc/en-us/articles/201361953",
+        "version_location": "css:h3"
+      },
+      {
+        "name": "Unity",
+        "vendor": "Unity",
+        "access_method": "Web Scraping",
+        "endpoint": "https://unity.com/releases/editor/archive",
+        "version_location": "css:.release-card"
+      }
+    ],
+    "sources": [
+      {
+        "vendor": "Microsoft",
+        "source_name": "Microsoft Lifecycle",
+        "url": "https://learn.microsoft.com/en-us/lifecycle/products/",
+        "access_method": "Web Scraping"
+      },
+      {
+        "vendor": "Google",
+        "source_name": "Chrome Releases",
+        "url": "https://chromereleases.googleblog.com/",
+        "access_method": "Web Scraping"
+      },
+      {
+        "vendor": "JetBrains",
+        "source_name": "Product Updates",
+        "url": "https://www.jetbrains.com/updates/",
+        "access_method": "Web Scraping"
+      }
+    ]
+  }
+}

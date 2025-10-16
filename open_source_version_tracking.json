@@ -1,0 +1,71 @@
+{
+  "open_source_version_tracking": {
+    "tracked_examples": [
+      {
+        "name": "Kubernetes",
+        "platform": "GitHub Releases",
+        "endpoint": "https://api.github.com/repos/kubernetes/kubernetes/releases/latest",
+        "version_location": "tag_name"
+      },
+      {
+        "name": "Redis",
+        "platform": "GitHub Releases",
+        "endpoint": "https://api.github.com/repos/redis/redis/releases/latest",
+        "version_location": "tag_name"
+      },
+      {
+        "name": "React",
+        "platform": "npm Registry",
+        "endpoint": "https://registry.npmjs.org/react",
+        "version_location": "dist-tags.latest"
+      },
+      {
+        "name": "TypeScript",
+        "platform": "npm Registry",
+        "endpoint": "https://registry.npmjs.org/typescript",
+        "version_location": "dist-tags.latest"
+      },
+      {
+        "name": "Django",
+        "platform": "PyPI",
+        "endpoint": "https://pypi.org/pypi/Django/json",
+        "version_location": "info.version"
+      },
+      {
+        "name": "PostgreSQL",
+        "platform": "GitHub Releases",
+        "endpoint": "https://api.github.com/repos/postgres/postgres/releases/latest",
+        "version_location": "tag_name"
+      },
+      {
+        "name": "Node.js",
+        "platform": "GitHub Releases",
+        "endpoint": "https://api.github.com/repos/nodejs/node/releases/latest",
+        "version_location": "tag_name"
+      },
+      {
+        "name": "Docker",
+        "platform": "GitHub Releases",
+        "endpoint": "https://api.github.com/repos/moby/moby/releases/latest",
+        "version_location": "tag_name"
+      }
+    ],
+    "platforms": [
+      {
+        "name": "PyPI",
+        "type": "Package Registry",
+        "url": "https://pypi.org"
+      },
+      {
+        "name": "npm",
+        "type": "Package Registry",
+        "url": "https://npmjs.org"
+      },
+      {
+        "name": "GitHub",
+        "type": "Code Hosting",
+        "url": "https://github.com"
+      }
+    ]
+  }
+}
